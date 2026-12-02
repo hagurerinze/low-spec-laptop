@@ -19,8 +19,8 @@ Date: December 2026
 
 | Laptop | RAM (total) | Disk | Session used for the RAM test |
 |---|---|---|---|
-| acer1 | 1.8 GB | not checked | bspwm (XFCE is also installed) |
-| dell | 3.7 GB | HDD | bspwm |
+| acer1 | 1.8 GB | HDD | bspwm (XFCE is also installed) |
+| dell | 3.7 GB | HDD | bspwm (XFCE is also installed, but not included on this markdown) |
 | acer2 | 1.7 GB | HDD | XFCE now, moving to bspwm for a fair test |
 
 ---
@@ -92,10 +92,10 @@ On acer2, the userspace time went up by 5.7s in the last boot, even if I changed
 |---|---|---|---|
 | acer1 | bspwm | about 500 MB | estimate, real number will be added |
 | dell | bspwm | 611 MB | measured after login, Brave closed |
-| acer2 | XFCE | 1.0 GB | measured after login |
+| acer2 | XFCE | 1.0 GB | measured after login, Brave clodes |
 | acer2 | bspwm | to be added | after I move to bspwm |
 
-Extra note: acer1 in an XFCE session (before I turned off fluidsynth and KDE Connect) used 925 MB.
+Extra note: acer1 in an XFCE session (before I turned off fluidsynth and KDE Connect) used 925 MB (after a bit testing, it can idle on 600-700~ MB.
 
 The laptops do not have the same total RAM, so compare with care.
 
